@@ -1,37 +1,4 @@
 {
-  "mode": "partial_recent_rss",
-  "api_status": 429,
-  "source": "https://rss.arxiv.org/rss/cs.CV+cs.RO+cs.AI+cs.LG",
-  "retrieved_at": "2026-12-01T13:30:46.095545+00:00",
-  "feed_announcement_date": "2026-12-01T00:00:00-05:00",
-  "feed_items": 2000,
-  "unique_items": 2000,
-  "feed_cap_reached": true,
-  "topics": {
-    "Interaction": {
-      "matched": 1,
-      "selected": 1
-    },
-    "World Model": {
-      "matched": 64,
-      "selected": 20
-    },
-    "VLM": {
-      "matched": 147,
-      "selected": 20
-    },
-    "VLA": {
-      "matched": 70,
-      "selected": 20
-    },
-    "Humanoid": {
-      "matched": 32,
-      "selected": 20
-    },
-    "3DGS/NeRF": {
-      "matched": 28,
-      "selected": 20
-    }
-  },
-  "notice": "Partial coverage: arXiv search API returned HTTP 429. Used the official recent cs.CV/cs.RO/cs.AI/cs.LG RSS announcement feed only. RSS dates in new rows are announcement/update dates, not submission dates. Existing records are preserved; historical gaps and categories outside this feed have NOT been recovered."
+  "mode": "api",
+  "retrieved_at": "2026-12-04T12:23:18.447116+00:00"
 }
